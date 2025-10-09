@@ -19,7 +19,8 @@ complaints help in early churn prediction?"
   5. Model Evaluation
 
 ## Results
-  By implementing this hybrid approach, the model achieved an accuracy of 86.75% for the RAG-based fine-tuned LLaMA model and an accuracy of 75.9% for the CatBoost model. 
+  By implementing this hybrid approach, the model achieved an accuracy of 86.75% for the RAG-based fine-tuned LLaMA model and an accuracy of 75.9% for the CatBoost model.
+  Tableau visualizations - https://public.tableau.com/app/profile/sakshi.kalungepatil/viz/SentimentAnalysis_17531350941390/Dashboard1
 
 
 
